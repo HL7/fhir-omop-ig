@@ -4,6 +4,9 @@
 # (And include comments like this justifying why)
 # See https://github.com/FHIR/sample-ig/blob/master/input/ignoreWarnings.txt for examples
 
+# 01 - The validator is throwing a warning about a valid FML function
+The value of the type parameter for copy could not be processed
+
 # 02 - It is intended not to assign a variable
 The source statement doesn't assign a variable to the source - check that this is what is intended
 
@@ -49,6 +52,12 @@ This IG is version 5.0.0, while the IG 'hl7.fhir.uv.ipa' is from version 4.0.1
 The ImplementationGuide is based on FHIR version 5.0.0 but package hl7.fhir.uv.ipa#1.1.0 is based on FHIR version 4.0.1. In general, this version mismatch should be avoided - some tools will try to make this work with variable degrees of success, but others will not even try
 The source variable refers to an unknown value set 'http://hl7.org/fhir/ValueSet/allergy-intolerance-category|4.0.1', so this concept map can't be checked
 The source variable refers to an unknown value set 'http://hl7.org/fhir/ValueSet/administrative-gender|4.0.1', so this concept map can't be checked
+The source path src.performed refers to the path Procedure.performed which is unknown	
+The source path s.code refers to the path Encounter.class.code which is unknown
+The source path src.period refers to the path Encounter.period which is unknown
+The source path src.hospitalization refers to the path Encounter.hospitalization which is unknown
+The FHIRPath expression passed as the evaluate parameter is invalid: Error evaluating FHIRPath expression: The name 'period' is not valid for any of the possible types: [http://hl7.org/fhir/StructureDefinition/Encounter] (at StructureMap.group[0].rule[0].rule[3].rule[0].target[0].parameter[0]) (@char 5)
+The FHIRPath expression passed as the evaluate parameter is invalid: Error evaluating FHIRPath expression: The name 'period' is not valid for any of the possible types: [http://hl7.org/fhir/StructureDefinition/Encounter] (at StructureMap.group[0].rule[0].rule[3].rule[1].target[0].parameter[0]) (@char 5)
 
 # 16 - Unknown parameters for the Requirements object and the new path-image-source introduced in the latest publisher
 Unknown Parameters: [requirements-category-vs=http://hl7.org/fhir/uv/omop/ValueSet/cs-categories]

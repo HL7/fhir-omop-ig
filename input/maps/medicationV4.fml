@@ -45,11 +45,9 @@ group MedExposure(source src : MedState, target tgt : DrugExpTable) {
             };
         };
         
-        src.reason : CodeableReference as s -> tgt then {
-          s.concept as scs -> tgt then {
-            scs.coding as sc -> tgt then {
-                sc.code as a -> tgt.stop_reason = a;
-                };
+        src.reasonCode as s -> tgt then {
+          s.coding as sc -> tgt then {
+            sc.code as a -> tgt.stop_reason = a;
             };
         };
     } "medMapping";
