@@ -24,10 +24,10 @@ The Transformation Engine is distinguished from the ETL Implementer (A5) in that
 
 Instance: omop-target-instance
 InstanceOf: ActorDefinition
-Title: "OMOP Target Instance"
+Title: "Target OMOP Instance"
 Usage: #definition
 * id = "tgt"
-* name = "OMOP_Target_Instance"
+* name = "Target_OMOP_Instance"
 * description = "The populated OMOP Common Data Model v5.4 database that is the output of the transformation. Conformance statements attached to this actor describe properties of the database state: what tables contain what kinds of records, what values are permitted in which fields, and what must or must not appear. These are checkable by data quality inspection independent of how the database was populated.
 
 Separating the Target Instance from the Transformation Engine matters because OMOP instances are often reused, merged, or incrementally extended. Properties attached to the Target Instance persist across transformation runs and across Engine versions. An OMOP instance populated by a non-conformant Engine can still be made conformant by post-processing; conversely, a conformant Engine operated against an unsuitable source can produce a non-conformant Target."
