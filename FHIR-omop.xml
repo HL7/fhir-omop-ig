@@ -38,17 +38,29 @@
 <artifact id="ConceptMap/ImmunizationVaccine" key="ConceptMap-ImmunizationVaccine" name="Immunization vaccine codes to OMOP"/>
 <artifact id="StructureDefinition/Location" key="StructureDefinition-Location" name="Location OMOP Table"/>
 <artifact id="StructureMap/AllergyMap" key="StructureMap-AllergyMap" name="Mapping Allergy resource to Observation OMOP Domain"/>
+<artifact id="StructureMap/AllergyMapV4" key="StructureMap-AllergyMapV4" name="Mapping Allergy resource to Observation OMOP Domain V4"/>
 <artifact id="StructureMap/BloodPressureVitalSignsMap" key="StructureMap-BloodPressureVitalSignsMap" name="Mapping Blood Pressure Vital Signs resource to Measurement OMOP Domain"/>
+<artifact id="StructureMap/BloodPressureVitalSignsMapV4" key="StructureMap-BloodPressureVitalSignsMapV4" name="Mapping Blood Pressure Vital Signs resource to Measurement OMOP Domain V4"/>
 <artifact id="StructureMap/ConditionMap" key="StructureMap-ConditionMap" name="Mapping Condition resource to Condition Occurrence OMOP Domain"/>
+<artifact id="StructureMap/ConditionMapV4" key="StructureMap-ConditionMapV4" name="Mapping Condition resource to Condition Occurrence OMOP Domain V4"/>
 <artifact id="StructureMap/EncounterVisitMap" key="StructureMap-EncounterVisitMap" name="Mapping Encounter resource to VisitOccurrence OMOP Domain"/>
+<artifact id="StructureMap/EncounterVisitMapV4" key="StructureMap-EncounterVisitMapV4" name="Mapping Encounter resource to VisitOccurrence OMOP Domain V4"/>
 <artifact id="StructureMap/ImmunizationMap" key="StructureMap-ImmunizationMap" name="Mapping Immunization resource to Drug Exposure OMOP Domain"/>
+<artifact id="StructureMap/ImmunizationMapV4" key="StructureMap-ImmunizationMapV4" name="Mapping Immunization resource to Drug Exposure OMOP Domain V4"/>
 <artifact id="StructureMap/MedicationMap" key="StructureMap-MedicationMap" name="Mapping MedicationStatement resource to DrugExposure OMOP Domain"/>
+<artifact id="StructureMap/MedicationMapV4" key="StructureMap-MedicationMapV4" name="Mapping MedicationStatement resource to DrugExposure OMOP Domain V4"/>
 <artifact id="StructureMap/MeasurementMap" key="StructureMap-MeasurementMap" name="Mapping Observation resource to Measurement OMOP Domain"/>
+<artifact id="StructureMap/MeasurementMapV4" key="StructureMap-MeasurementMapV4" name="Mapping Observation resource to Measurement OMOP Domain V4"/>
 <artifact id="StructureMap/ObservationMap" key="StructureMap-ObservationMap" name="Mapping Observation resource to Observation OMOP Domain"/>
+<artifact id="StructureMap/ObservationMapV4" key="StructureMap-ObservationMapV4" name="Mapping Observation resource to Observation OMOP Domain V4"/>
 <artifact id="StructureMap/PersonMap" key="StructureMap-PersonMap" name="Mapping Patient resource to Person OMOP Domain"/>
+<artifact id="StructureMap/PersonMapV4" key="StructureMap-PersonMapV4" name="Mapping Patient resource to Person OMOP Domain V4"/>
 <artifact id="StructureMap/ProcedureMap" key="StructureMap-ProcedureMap" name="Mapping Procedure resource to Procedure Occurrence OMOP Domain"/>
+<artifact id="StructureMap/ProcedureMapV4" key="StructureMap-ProcedureMapV4" name="Mapping Procedure resource to Procedure Occurrence OMOP Domain V4"/>
 <artifact id="StructureMap/SimpleVitalSignsMap" key="StructureMap-SimpleVitalSignsMap" name="Mapping Vital Ssigns resource to Measurement OMOP Domain"/>
+<artifact id="StructureMap/SimpleVitalSignsMapV4" key="StructureMap-SimpleVitalSignsMapV4" name="Mapping Vital Ssigns resource to Measurement OMOP Domain V4"/>
 <artifact id="StructureMap/RecordSetMap" key="StructureMap-RecordSetMap" name="Mapping an International Patient Summary resource to OMOP domains collected in a RecordSet resource"/>
+<artifact id="StructureMap/RecordSetMapV4" key="StructureMap-RecordSetMapV4" name="Mapping an International Patient Summary resource to OMOP domains collected in a RecordSet resource V4"/>
 <artifact id="StructureDefinition/Measurement" key="StructureDefinition-Measurement" name="Measurement OMOP Table"/>
 <artifact id="Requirements/fromNarrative" key="Requirements-fromNarrative" name="Narrative Conformance Statements"/>
 <artifact id="StructureDefinition/NoteNLP" key="StructureDefinition-NoteNLP" name="Note NLP OMOP Table"/>
@@ -60,6 +72,7 @@
 <artifact id="StructureDefinition/PayerPlanPeriod" key="StructureDefinition-PayerPlanPeriod" name="Payer Plan Period OMOP Table"/>
 <artifact id="StructureDefinition/Person" key="StructureDefinition-Person" name="Person OMOP Table"/>
 <artifact id="StructureDefinition/ProcedureOccurrence" key="StructureDefinition-ProcedureOccurrence" name="Procedure Occurrence OMOP Table"/>
+<artifact id="ConceptMap/ProcedureType" key="ConceptMap-ProcedureType" name="Procedure type codes to OMOP"/>
 <artifact id="StructureDefinition/Provider" key="StructureDefinition-Provider" name="Provider OMOP Table"/>
 <artifact id="StructureDefinition/Specimen" key="StructureDefinition-Specimen" name="Specimen OMOP Table"/>
 <artifact id="ActorDefinition/trm" key="ActorDefinition-trm" name="Terminology Server"/>
