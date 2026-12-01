@@ -58,6 +58,11 @@ pages:
     extension:
       - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status
         valueCode: trial-use
+  F2OGeneralIssues.md:
+    title: Common Challenges When Transforming FHIR to OMOP
+    extension:
+      - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status
+        valueCode: trial-use
   SourceData.md:
     title: Source Data Acquisition and Expectations
     extension:
@@ -68,18 +73,13 @@ pages:
     extension:
       - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status
         valueCode: trial-use
-  F2OGeneralIssues.md:
-    title: Common Challenges When Transforming FHIR to OMOP
+  FHIRModifierExtensions.md:
+    title: Understanding FHIR Modifier Extensions
     extension:
       - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status
         valueCode: trial-use
   StrategiesBestPractices.md:
     title: Transformation Strategies & Best Practices
-    extension:
-      - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status
-        valueCode: trial-use
-  FHIRModifierExtensions.md:
-    title: Understanding FHIR Modifier Extensions
     extension:
       - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status
         valueCode: trial-use
