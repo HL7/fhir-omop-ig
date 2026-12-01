@@ -146,7 +146,7 @@ menu:
     Use Cases: UseCases.html
     Acknowledgements: credits.html
   General Guidance:
-    Common Issues: F2OGeneralIssues.html
+    Common Challenges: F2OGeneralIssues.html
     Source Data: SourceData.html
     Identifiers and Privacy: IdentifiersPrivacy.html
     Understanding FHIR Modifier Extensions: FHIRModifierExtensions.html
