@@ -6,7 +6,7 @@ The IG focuses exclusively on the FHIR-to-OMOP direction. Prior community work h
 
 {::options parse_block_html="false" /}
 <figure>
-<figcaption><b>FHIR sources and CDM are defined outside of this IG. This IG defines the transformations between them </b></figcaption>
+<figcaption><b>FHIR sources and CDM are defined outside of this IG. This IG defines the transformations between them.</b></figcaption>
 <img src="F2OIG.png" style="padding-top:0;padding-bottom:30px" width="800" alt="Scope of the FHIR to OMOP Implementation Guide"/>
 </figure>
 {::options parse_block_html="true" /}
