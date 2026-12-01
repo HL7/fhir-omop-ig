@@ -4,23 +4,8 @@
 # (And include comments like this justifying why)
 # See https://github.com/FHIR/sample-ig/blob/master/input/ignoreWarnings.txt for examples
 
-# 01 - Various FML functions that are valid but the validator does not currently check them
-Transform evaluate not checked yet
-Transform cast not checked yet
-
 # 02 - It is intended not to assign a variable
 The source statement doesn't assign a variable to the source - check that this is what is intended
-
-# 03 - This has been verified to be the actual FHIRPath expression needed to make the transform work.  The error is incorrect - see https://chat.fhir.org/#narrow/channel/379173-FHIR-Mapping-Language/topic/.E2.9C.94.20evaluate.20transform.3F
-
-The FHIRPath expression passed as the evaluate parameter is invalid: Error evaluating FHIRPath expression: The name 'src' is not valid for any of the possible types: [http://hl7.org/fhir/StructureDefinition/Person] (@char 1)
-The FHIRPath expression passed as the evaluate parameter is invalid: Error evaluating FHIRPath expression: The name 'src' is not valid for any of the possible types: [http://hl7.org/fhir/uv/omop/StructureDefinition/VisitOccurrence] (@char 1)
-The FHIRPath expression passed as the evaluate parameter is invalid: Error evaluating FHIRPath expression: The name 'src' is not valid for any of the possible types: [http://hl7.org/fhir/StructureDefinition/Observation] (@char 1)
-The FHIRPath expression passed as the evaluate parameter is invalid: Error evaluating FHIRPath expression: The name 'src' is not valid for any of the possible types: [http://hl7.org/fhir/uv/omop/StructureDefinition/DrugExposure] (@char 1)
-The FHIRPath expression passed as the evaluate parameter is invalid: Error evaluating FHIRPath expression: The name 'edt' is not valid for any of the possible types: [http://hl7.org/fhir/uv/omop/StructureDefinition/Measurement] (@char 1)
-The FHIRPath expression passed as the evaluate parameter is invalid: Error evaluating FHIRPath expression: The name 'eps' is not valid for any of the possible types: [http://hl7.org/fhir/uv/omop/StructureDefinition/Measurement] (@char 1)
-The FHIRPath expression passed as the evaluate parameter is invalid: Error evaluating FHIRPath expression: The name 's' is not valid for any of the possible types: [http://hl7.org/fhir/uv/omop/StructureDefinition/Measurement] (@char 1)
-
 
 # 04 - Deprecated value set that is used in FHIR core
 Reference to deprecated ValueSet http://hl7.org/fhir/ValueSet/jurisdiction|5.0.0
@@ -28,8 +13,8 @@ Reference to deprecated ValueSet http://hl7.org/fhir/ValueSet/jurisdiction|5.0.0
 # 05 - Codesystem is experimental but is used in Implementation Guide resource
 Reference to experimental CodeSystem http://hl7.org/fhir/guide-parameter-code|5.0.0
 
-# 06 - This warning is all on Logical Models and we are matching the names of the elements in the OMOP tables.
-Constraint failed: eld-20: 'The first component of the path should be UpperCamelCase.  Additional components (following a '.') should be lowerCamelCase.  If this syntax is not adhered to, code generation tools may be broken. Logical models may be less concerned about this implication. (path.matches('^[A-Za-z][A-Za-z0-9]{0,63}(\\.[a-z][A-Za-z0-9]{0,63}(\\[x])?)*$'))' (defined in http://hl7.org/fhir/StructureDefinition/ElementDefinition)
+# 06 - This warning "The first component of the path should be UpperCamelCase. Additional components (following a '.') should be lowerCamelCase. If this syntax is not adhered to, code generation tools may be broken. Logical models may be less concerned about this implication." is all on Logical Models and we are matching the names of the elements in the OMOP tables.
+Constraint failed: eld-20%
 
 # 08 - We are providing example concept maps and the FHIR resources do not have required bindings and neither do the OMOP bindings
 The source variable does not have a required binding, so this concept map can't be checked
