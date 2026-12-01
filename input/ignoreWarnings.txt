@@ -52,12 +52,20 @@ This IG is version 5.0.0, while the IG 'hl7.fhir.uv.ipa' is from version 4.0.1
 The ImplementationGuide is based on FHIR version 5.0.0 but package hl7.fhir.uv.ipa#1.1.0 is based on FHIR version 4.0.1. In general, this version mismatch should be avoided - some tools will try to make this work with variable degrees of success, but others will not even try
 The source variable refers to an unknown value set 'http://hl7.org/fhir/ValueSet/allergy-intolerance-category|4.0.1', so this concept map can't be checked
 The source variable refers to an unknown value set 'http://hl7.org/fhir/ValueSet/administrative-gender|4.0.1', so this concept map can't be checked
+
+# 15a - Procedure.occurrence in R5 was Procedure.performed in R4
 The source path src.performed refers to the path Procedure.performed which is unknown	
+
+# 15b - Encounter class is CodeableConcept in R5 but Coding in R4
 The source path s.code refers to the path Encounter.class.code which is unknown
+
+# 15c - Encounter.period in R4 became multiple elements in R5
 The source path src.period refers to the path Encounter.period which is unknown
-The source path src.hospitalization refers to the path Encounter.hospitalization which is unknown
 The FHIRPath expression passed as the evaluate parameter is invalid: Error evaluating FHIRPath expression: The name 'period' is not valid for any of the possible types: [http://hl7.org/fhir/StructureDefinition/Encounter] (at StructureMap.group[0].rule[0].rule[3].rule[0].target[0].parameter[0]) (@char 5)
 The FHIRPath expression passed as the evaluate parameter is invalid: Error evaluating FHIRPath expression: The name 'period' is not valid for any of the possible types: [http://hl7.org/fhir/StructureDefinition/Encounter] (at StructureMap.group[0].rule[0].rule[3].rule[1].target[0].parameter[0]) (@char 5)
+
+# 15d - Encounter.hospitalization in R4 became Encounter.admission in R5
+The source path src.hospitalization refers to the path Encounter.hospitalization which is unknown
 
 # 16 - Unknown parameters for the Requirements object and the new path-image-source introduced in the latest publisher
 Unknown Parameters: [requirements-category-vs=http://hl7.org/fhir/uv/omop/ValueSet/cs-categories]
