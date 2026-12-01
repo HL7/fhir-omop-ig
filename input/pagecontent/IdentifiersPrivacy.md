@@ -32,7 +32,7 @@ Many OMOP implementations reside within system architectures that have business 
 
 ##### Deriving OMOP Primary Keys from FHIR Source Data
 
-When implementers need to derive OMOP integer primary keys (e.g.,  visit_occurrence_id`, `condition_occurrence_id`) from FHIR source data, the FHIR **logical identifier** (`Resource.id` combined with the resource type) is the more semantically appropriate FHIR field to consider.
+When implementers need to derive OMOP integer primary keys (e.g., `visit_occurrence_id`, `condition_occurrence_id`) from FHIR source data, the FHIR **logical identifier** (`Resource.id` combined with the resource type) is the more semantically appropriate FHIR field to consider.
 The FHIR logical identifier is the server-assigned primary key for that resource instance and most closely parallels the role of an OMOP `_id` field.
 
 **Important caveats for this approach:**
