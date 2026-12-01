@@ -1,10 +1,10 @@
-# Considerations for Transforming Encounter Resources
+### Considerations for Transforming Encounter Resources
 Transforming FHIR Encounter resources to OMOP presents several unique challenges that require careful consideration of data semantics, structural differences, and compliance requirements. The mapping decisions made during this transformation process can significantly impact data integrity, traceability, and analytical capabilities in the target OMOP database.
 
-## Identifier Handling for Visit Occurrence
+### Identifier Handling for Visit Occurrence
 This section addresses identifier mapping considerations specific to the `Encounter` → `visit_occurrence` transformation. For the general framework governing all identifier handling across resource types, see [Identifier Management](IdentifiersPrivacy.html#identifier-management) and [Privacy and De-identification Considerations](IdentifiersPrivacy.html#privacy-and-de-identification-considerations).
 
-### Background: FHIR Encounter Identifier Types
+#### Background: FHIR Encounter Identifier Types
 
 The FHIR `Encounter` resource exposes two distinct identifier mechanisms that must not be conflated when mapping to OMOP:
 
@@ -16,7 +16,7 @@ The FHIR `Encounter` resource exposes two distinct identifier mechanisms that mu
 See the FHIR specification:
 [Resource Identification: Logical vs. Business Identifiers](https://hl7.org/fhir/R4/resource.html#identification)
 
-### Mapping to `visit_occurrence_id`
+#### Mapping to `visit_occurrence_id`
 
 The `visit_occurrence_id` is the OMOP-generated integer primary key for each record in the `visit_occurrence` table. It is the mechanism by which other OMOP tables (e.g.,`condition_occurrence`, `procedure_occurrence`) link clinical events back to their associated visit.
 
@@ -31,7 +31,7 @@ If traceability from a `visit_occurrence` record back to its originating FHIR `E
 
 If selected FHIR business identifiers (`Encounter.identifier`) must also be retained for operational traceability, they might be stored in this same external table under appropriate access controls, subject to de-identification assessment (see [Privacy and De-identification Considerations](IdentifiersPrivacy.html#privacy-and-de-identification-considerations)).
 
-### Mapping to `visit_source_value`
+#### Mapping to `visit_source_value`
 
 `visit_source_value` is intended to hold a human-readable or coded representation of the **encounter type or classification** as it appeared in the source EHR, such as the source system's code or description for inpatient, outpatient, emergency, etc.
 
@@ -96,7 +96,7 @@ Several technical constraints can impact identifier transformation:
 </identifier>
 ```
 
-## Transformation Strategies
+### Transformation Strategies
 Given the complexity and variability of identifier structures in FHIR, a standardized one-size-fits-all mapping approach to OMOP is not practical. Implementation teams ought to consider the following strategies:
 
 **Case-by-Case Evaluation**: Conduct thorough analysis of available FHIR identifier elements and their semantic meaning within the source system context. This evaluation ought to inform the selection of appropriate target fields in OMOP while considering data integrity and compliance requirements.

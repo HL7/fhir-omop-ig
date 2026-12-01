@@ -1,10 +1,10 @@
-# Medication Resources
+### Medication Resources
 Please note: this StructureMap page contains both MedicationRequest and MedicationStatement FHIR Resource source recommendations and considerations.  
 
-## MedicationRequest Resource Considerations
+#### MedicationRequest Resource Considerations
 The FHIR MedicationRequest resource represents a prescription or order for medication, capturing the intent to prescribe rather than confirming actual medication administration or patient adherence. A challenge with MedicationRequest resources is appropriate reconciliation of administrative workflow data with clinical research requirements. When mapping MedicationRequest data to the OMOP Common Data Model's drug_exposure table, implementers ought to consider the inherent limitations of prescription data and apply [appropriate transformation processes](StrategiesBestPractices.html) to prevent misinterpretation in downstream analyses. OMOP conventions acknowledge this difference and allow utilization of prescriptions as drug exposure records. Appropriate utilization of the drug_type_concept to differenetiate prescribed medication records from administered medications (covered under FHIR MedicationStatemnt Resource section below), medication histories, patient-reported exposures etc is required.
 
-### Excluding MedicationRequest Intent Element
+#### Excluding MedicationRequest Intent Element
 The FHIR to OMOP working group determined that the FHIR MedicationRequest Intent field ought to deliberately be excluded from OMOP mapping. This field captures medication order administrative workflow values such as "proposal," "plan," "order," and "instance-order," which serve care coordination and clinical decision-making but do not contribute meaningful clinical information. This decision aligns with OMOP's focus on clinically significant events rather than process-oriented workflow data, maintaining a streamlined structure that prioritizes patient outcomes and treatment analysis over administrative context. If an OMOP implementation is focused on analyses of administrative processes as a primary use case, this exclusion might be reconsidered at implementation, but for the purposes of this IG, this element has been deemed as out-of-scope.
 
 ### Drug Type Concept ID Assignment
@@ -19,7 +19,7 @@ The Requester field identifies the healthcare provider who issued the medication
 ### Medication Dosage Information
 The dosageInstruction field within MedicationRequest provides valuable information for populating OMOP's SIG (signatura) or dose-related fields. This information captures the prescribed dosing regimen and administration instructions, which can be crucial for understanding the intended therapeutic approach even when actual adherence cannot be confirmed.
 
-## Implementation Documentation Requirements
+### Implementation Documentation Requirements
 Among the [Best Practices reccommended by this IG](StrategiesBestPractices.html), clear documentation ought to accompany any transformation that includes MedicationRequest mappings, specifically addressing:
 
 - The temporal limitations of using AuthoredOn dates as exposure start dates
@@ -27,7 +27,7 @@ Among the [Best Practices reccommended by this IG](StrategiesBestPractices.html)
 - The need for appropriate filtering based on drug_type_concept_id
 - Recommendations for handling prescription data in various analytical contexts
 
-## MedicationStatement Resource Considerations
+### MedicationStatement Resource Considerations
 The FHIR MedicationStatement resource represents documented or observed medication intake, providing evidence that is closer to actual drug exposure than prescription data or medication histories alone. When implementing MedicationStatement to OMOP drug_exposure mappings, consider MedicationStatement data as closer to confirmed exposure than MedicationRequest, but apply appropriate caution for self-reported information. The mapping ought to preserve temporal information through effectiveDate, maintain medication coding through mapping to Standard OMOP concepts, document status information for research context, and utilize appropriate drug_type_concept_id values to reflect the data's provenance. This approach balances the enhanced exposure evidence that MedicationStatement provides while maintaining appropriate skepticism about data quality inherent in patient-reported medication information and ensuring proper categorization for downstream analysis.
 
 While MedicationStatement represents stronger evidence of exposure compared to MedicationRequest, implementers ought to recognize that this data might vary in reliability. Patient-reported data can involve recall bias, and retrospective statements might not capture exact intake dates. The implementation guide recommends treating MedicationStatement data with attention to these limitations while acknowledging its superiority over purely prescriptive data.

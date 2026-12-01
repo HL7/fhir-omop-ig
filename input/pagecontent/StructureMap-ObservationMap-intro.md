@@ -1,8 +1,8 @@
-# Observation Resource Considerations
-### Observation Category Definitions and Clinical Context
+### Observation Resource Considerations
+#### Observation Category Definitions and Clinical Context
 FHIR Observation Categories serve as organizational tools within EHR systems, providing essential context for clinical decision support and data retrieval operations. The categories in the [FHIR observation-category value set](https://www.hl7.org/fhir/R4B/codesystem-observation-category.html) encompass a spectrum of clinical observations, including Social History, Vital Signs, Laboratory, Imaging, Procedure, Survey, Exam, Therapy, and Activity. Considering the OMOP CDM semantically-based framework, FHIR Observations with observation-categories such as Laboratory and Vital Signs might actually map to OMOP's Measurement domain or other domain tables. As such, FHIR Observations might or might not align naturally with OMOP's existing Observation domain architecture, where the data are normalized across the OMOP CDM through Standardized concepts established in each domain. (See: [OMOP Domain Assignment Logic](codemappings.html#omop-domain-assignment-logic) for more information.) 
 
-## A Domain-Based Mapping Strategy
+### A Domain-Based Mapping Strategy
 OMOP's domain structure inherently categorizes data elements into logical groupings, with the Measurement domain handling quantitative clinical data and the Observation domain managing qualitative findings and contextual information. This existing structure effectively represents many FHIR categories without requiring explicit category mapping. At a high-level, mapping rules can be aligned with OMOP domains as reprsented in the table below However, the nuanced distinction between clinical observations and patient-reported data, or between routine clinical measurements and lifestyle assessments, might not be adequately preserved through domain assignment alone. 
 
 ### FHIR to OMOP Mapping Documentation
@@ -40,7 +40,7 @@ OMOP's domain structure inherently categorizes data elements into logical groupi
 
 Keep in mind that the domain-based guidelines outlined above serve as one of many approaches to consider, with recognition that specific edge cases will require detailed concept-based mapping decisions during implementation.
 
-## Value Type Mapping Specifications
+### Value Type Mapping Specifications
 
 FHIR Observation resources support multiple value types (Quantity, CodeableConcept, string, Boolean), requiring careful consideration for OMOP field assignments. The following mapping strategy addresses this complexity through type-specific field assignments.
 

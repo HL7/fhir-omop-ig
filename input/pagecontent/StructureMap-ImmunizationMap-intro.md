@@ -1,17 +1,17 @@
-# Immunization Resource Considerations
-## Terminology and Code Systems: CVX (Vaccines Administered)
+### Immunization Resource Considerations
+#### Terminology and Code Systems: CVX (Vaccines Administered)
 Aligned with the IPA Immunization profile recommendations, CVX is the reccomended terminology to use for vaccine administration records.  CVX provides a standardized coding system specifically designed for vaccines in healthcare data and is regularly updated to include new vaccines, including COVID-19 vaccines in recent versions.
 
 > **NOTE:** The OMOP concept identifiers shown in the examples on this page reflect the OHDSI Standardized Vocabularies as they stood when this guide was written. Concept mappings, Standard concept designations, domain assignments, and display names can change between vocabulary releases. Implementers ought to verify these values against the vocabulary version their transformation is bound to rather than copying them forward.
 
-### Terminology Flexibility
+#### Terminology Flexibility
 While CVX serves as the preferred terminology, we reccomend maintaining flexibility to accommodate alternative coding systems commonly found in real-world data sources. This flexibility ensures that the mapping can effectively handle variations in source data coding practices across different healthcare organizations and systems. The IPA profile's "example binding" for immunization terminology allows for the inclusion of other code systems such as:
 - CPT (Common Procedural Terminology) codes
 - Other locally used immunization coding systems
 - Legacy coding systems from source data
 
-## OMOP Domain Mapping Selection
-### Dual-Table Approach Based on Data Completeness
+### OMOP Domain Mapping Selection
+#### Dual-Table Approach Based on Data Completeness
 To determine the appropriate OMOP domain for immunization records, employ a data-driven approach 
 
 <table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%;">
@@ -61,7 +61,7 @@ This dual-table approach addresses data quality concerns by:
 - Enabling OMOP users to differentiate data quality levels for analysis purposes
 - Supporting quality measures that rely on documented drug exposures while preserving incomplete data for reference
 
-## Evaluating Resource Immunization Status Element
+### Evaluating Resource Immunization Status Element
 Healthcare organizations implementing FHIR to OMOP transformations face a critical decision when handling immunization data: how to appropriately manage the mandatory status field required by the FHIR IPA Implementation Guide. The recommended approach focuses on **including only immunizations with "completed" or "in progress" status** in the OMOP database. This strategy addresses the challenge arising when attempting to map FHIR's "not done" status to OMOP's existing field structures. Early attempts to preserve "not done" statuses by mapping them to fields like "stop reason" created significant risks for data misinterpretation, as these fields serve different clinical purposes than indicating an immunization was never administered.
 
 The filtering approach during transformation ensures that only clinically meaningful immunization records enter the OMOP database. Each included immunization must contain the mandatory FHIR elements: status, vaccine code, patient reference, and administration date. By excluding "not done" records, organizations maintain the clinical accuracy of their OMOP data while supporting reliable analytics and research outcomes.

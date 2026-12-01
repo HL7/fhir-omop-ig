@@ -1,14 +1,14 @@
-# Condition & Problem List Resource Considerations
+### Condition & Problem List Resource Considerations
 Please note: a Condition use case is provided in the [Free Text in CodeableConcept](CodeableConceptPattern.html#free-text-in-codeableconcepts)  code mapping pattern section of this IG.  
 
-## Condition Start Date vs. Recorded Date
+#### Condition Start Date vs. Recorded Date
 When implementing FHIR-to-OMOP transformations, two temporal concepts require careful consideration due to their distinct semantic meanings and downstream impact to analyses. Understanding these differences is crucial for implementers working on interoperability projects and clinical data warehousing initiatives.
 
-### Understanding Condition Start Date
+#### Understanding Condition Start Date
 The condition start date represents the clinically determined onset of the condition and forms the foundation of temporal analysis in clinical research. In FHIR implementations, this information is primarily sourced from Condition.onsetDateTime or Condition.onsetPeriod fields. When these explicit onset fields are unavailable, ETL developers often need to implement fallback logic that examines Condition.recordedDate or extract temporal information from clinical notes through natural language processing or manual extraction processes.
 This temporal marker maps directly to CONDITION_OCCURRENCE.condition_start_date in the OMOP Common Data Model. The clinical significance of this field cannot be overstated, as it serves as the cornerstone for temporal analyses, disease progression modeling, and epidemiological cohort studies where clinical timeline accuracy is paramount for valid research outcomes.
 
-### The Role of Recorded Date
+#### The Role of Recorded Date
 In contrast to the clinical onset, the recorded date captures when the condition was actually documented in the source system. This administrative timestamp reflects the healthcare workflow and documentation practices rather than the clinical reality of disease onset. In FHIR resources, this information is typically found in Condition.recordedDate, though the availability of this field varies significantly across different EHR implementations and vendor configurations.
 The challenge for implementers lies in the fact that the OMOP CDM lacks a native equivalent field for recorded dates. This architectural decision reflects OMOP's focus on clinical events rather than administrative metadata. However, several implementation strategies can address this gap, including the development of custom extensions within the CONDITION_OCCURRENCE table, creation of dedicated metadata tables for comprehensive provenance tracking, utilization of the NOTE table with structured content, or establishing separate ETL audit tables that maintain this temporal information alongside the clinical data.
 
