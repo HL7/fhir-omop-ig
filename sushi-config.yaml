@@ -9,20 +9,12 @@ name: FHIROMOP
 title: FHIR to OMOP FHIR IG
 description: An IG that provides the mappings and use cases for converting from FHIR to OMOP.
 status: active # draft | active | retired | unknown
-version: 2.0.0-ballot
+version: 2.0.0
 fhirVersion: 5.0.0 # https://www.hl7.org/fhir/valueset-FHIR-version.html
 copyrightYear: 2023+
-releaseLabel: STU 1 Ballot
+releaseLabel: STU 1
 license: CC0-1.0 # https://www.hl7.org/fhir/valueset-spdx-license.html
 jurisdiction: http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World" # https://www.hl7.org/fhir/valueset-jurisdiction.html
-dependencies:
-  hl7.fhir.r4.core: 4.0.1
-#   hl7.fhir.uv.omop:
-#     id: omop
-#     version: 7.0.0
-#     uri: http://hl7.org/fhir/us/core/ImplementationGuide/hl7.fhir.us.core
-#     reason: |
-#       Defines USCDI v4 EHR expectations on a range of resources that will be passed to and/or queried by CRD servers.  
 publisher:
   name: HL7 International / Biomedical Research and Regulation
   url: http://www.hl7.org/Special/committees/rcrim

@@ -2,7 +2,7 @@
 <specification xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" ballotUrl="http://hl7.org/fhir/uv/omop/2.0.0-202609-ballot" ciUrl="https://build.fhir.org/ig/HL7/fhir-omop-ig" defaultVersion="1.0.0" defaultWorkgroup="brr" gitUrl="https://github.com/HL7/fhir-omop" url="http://hl7.org/fhir/uv/omop">
 <version code="current" url="https://build.fhir.org/ig/HL7/fhir-omop-ig"/>
 <version code="2.0.0-ballot" url="http://hl7.org/fhir/uv/omop/2.0.0-202609-ballot"/>
-<version code="1.0.0" url="http://hl7.org/fhir/uv/omop/INFORMATIVE1"/>
+<version code="1.0.0" deprecated="true" url="http://hl7.org/fhir/uv/omop/INFORMATIVE1"/>
 <version code="1.0.0-ballot" deprecated="true" url="http://hl7.org/fhir/uv/omop/2025Sep"/>
 <artifactPageExtension value="-definitions"/>
 <artifactPageExtension value="-examples"/>
@@ -65,7 +65,6 @@
 <artifact id="Requirements/fromNarrative" key="Requirements-fromNarrative" name="Narrative Conformance Statements"/>
 <artifact id="StructureDefinition/NoteNLP" key="StructureDefinition-NoteNLP" name="Note NLP OMOP Table"/>
 <artifact id="StructureDefinition/Note" key="StructureDefinition-Note" name="Note OMOP Table"/>
-<artifact id="ActorDefinition/tgt" key="ActorDefinition-tgt" name="OMOP Target Instance"/>
 <artifact id="StructureDefinition/Observation" key="StructureDefinition-Observation" name="Observation OMOP Table"/>
 <artifact id="StructureDefinition/ObservationPeriod" key="StructureDefinition-ObservationPeriod" name="Observation Period OMOP Table"/>
 <artifact id="StructureDefinition/RecordSet" key="StructureDefinition-RecordSet" name="Patient Record Setting"/>
@@ -75,6 +74,7 @@
 <artifact id="ConceptMap/ProcedureType" key="ConceptMap-ProcedureType" name="Procedure type codes to OMOP"/>
 <artifact id="StructureDefinition/Provider" key="StructureDefinition-Provider" name="Provider OMOP Table"/>
 <artifact id="StructureDefinition/Specimen" key="StructureDefinition-Specimen" name="Specimen OMOP Table"/>
+<artifact id="ActorDefinition/tgt" key="ActorDefinition-tgt" name="Target OMOP Instance"/>
 <artifact id="ActorDefinition/trm" key="ActorDefinition-trm" name="Terminology Server"/>
 <artifact id="ActorDefinition/xfm" key="ActorDefinition-xfm" name="Transformation Engine"/>
 <artifact id="StructureDefinition/VisitDetail" key="StructureDefinition-VisitDetail" name="Visit Detail OMOP Table"/>

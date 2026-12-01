@@ -1,9 +1,9 @@
 {
   "package-id" : "hl7.fhir.uv.omop",
-  "version" : "2.0.0-ballot",
-  "path" : "http://hl7.org/fhir/uv/omop/2.0.0-202609-ballot",
-  "status" : "ballot",
+  "version" : "2.0.0",
+  "path" : "http://hl7.org/fhir/uv/omop/2.0.0",
+  "status" : "trial-use",
   "sequence" : "STU 1",
-  "mode": "working",
-  "desc" : "This is the first STU ballot of the FHIR to OMOP IG."
+  "mode": "milestone",
+  "desc" : "A FHIR IG that provides guidance on converting from FHIR to OMOP structures, including sample StructureMaps and a FHIR representation of the OMOP tables."
 }
