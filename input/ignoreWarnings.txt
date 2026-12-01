@@ -4,9 +4,6 @@
 # (And include comments like this justifying why)
 # See https://github.com/FHIR/sample-ig/blob/master/input/ignoreWarnings.txt for examples
 
-# 01 - The validator is throwing a warning about a valid FML function
-The value of the type parameter for copy could not be processed
-
 # 02 - It is intended not to assign a variable
 The source statement doesn't assign a variable to the source - check that this is what is intended
 
@@ -72,3 +69,6 @@ Unknown Parameters: [requirements-category-vs=http://hl7.org/fhir/uv/omop/ValueS
 Unknown code 'path-image-source' in the CodeSystem 'http://hl7.org/fhir/tools/CodeSystem/ig-parameters' version '1.3.0'
 Extension url 'http://hl7.org/fhir/6.0/StructureDefinition/extension-Requirements.actor.key' is not valid (invalid Version '6.0')
 
+# 17 - These are example concept maps and the THO code system is flat when it might actually have some hierarchy as indicated
+The code hosp-trans is mapped to 38004515 as 'equivalent', and born is mapped to 38004515 as 'source-is-narrower-than-target', which means that hosp-trans should subsume born, but it does not
+The code home is mapped to 8536 as 'equivalent', and alt-home is mapped to 8536 as 'source-is-narrower-than-target', which means that home should subsume alt-home, but it does not
