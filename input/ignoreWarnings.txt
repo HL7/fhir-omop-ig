@@ -21,13 +21,13 @@ The source variable does not have a required binding, so this concept map can't 
 The target variable does not have a required binding, so this concept map can't be checked
 
 # 09 - We are mapping to OHDSI terminology and this is a known limitation
-The Target Code System https://fhir-terminology.ohdsi.org is not fully defined and populated, and no targetScope is specified, so the target code checking will not be performed
+Target Code System https://fhir-terminology.ohdsi.org doesn't have all content (content = not-present), so the target codes cannot be checked
 
 # 10 - These are example code systems we are using in our ConceptMaps and this is a known limitation
-The Source Code System http://www.nlm.nih.gov/research/umls/rxnorm is not fully defined and populated, and no sourceScope is specified, so the source code checking will not be performed
-The Source Code System http://hl7.org/fhir/sid/cvx is not fully defined and populated, and no sourceScope is specified, so the source code checking will not be performed
-The Source Code System http://loinc.org is not fully defined and populated, and no sourceScope is specified, so the source code checking will not be performed
 The Source Code System http://snomed.info/sct is not fully defined and populated, and no sourceScope is specified, so the source code checking will not be performed
+Source Code System http://www.nlm.nih.gov/research/umls/rxnorm doesn't have all content (content = not-present), so the source codes cannot be checked
+Source Code System http://loinc.org is only supported on the terminology server, so the source codes are not validated for performance reasons
+Source Code System http://hl7.org/fhir/sid/cvx doesn't have all content (content = not-present), so the source codes cannot be checked
 
 # 11 - Explanation of conformance language in the conformance page
 The html source contains the word 'SHALL' but it is not in a text phrase marked as a conformance clause: 'The conformance verbs SHALL, SHOULD, and MAY are interpreted per RFC 8174.'
@@ -43,3 +43,15 @@ The property 'abstract' has no definition in CodeSystem.property. Many terminolo
 
 # 14 - We want to associate our requirement categories to the Requirements-Category code system but it is not in THO yet.  When it does, we will fix the property to use that code system.  For now, we are specifying the codes without a code system.
 A code with no system has no defined meaning, and it cannot be validated. A system should be provided
+
+# 15 - We have a set of FHIR R4 Structure Maps and FHIR R5 Structure Maps.  The guide is R5 based so those have no errors.  But the R4 ones have warnings and errors since the validator is rightfully checking them against R5 structures.
+This IG is version 5.0.0, while the IG 'hl7.fhir.uv.ipa' is from version 4.0.1
+The ImplementationGuide is based on FHIR version 5.0.0 but package hl7.fhir.uv.ipa#1.1.0 is based on FHIR version 4.0.1. In general, this version mismatch should be avoided - some tools will try to make this work with variable degrees of success, but others will not even try
+The source variable refers to an unknown value set 'http://hl7.org/fhir/ValueSet/allergy-intolerance-category|4.0.1', so this concept map can't be checked
+The source variable refers to an unknown value set 'http://hl7.org/fhir/ValueSet/administrative-gender|4.0.1', so this concept map can't be checked
+
+# 16 - Unknown parameters for the Requirements object and the new path-image-source introduced in the latest publisher
+Unknown Parameters: [requirements-category-vs=http://hl7.org/fhir/uv/omop/ValueSet/cs-categories]
+Unknown code 'path-image-source' in the CodeSystem 'http://hl7.org/fhir/tools/CodeSystem/ig-parameters' version '1.3.0'
+Extension url 'http://hl7.org/fhir/6.0/StructureDefinition/extension-Requirements.actor.key' is not valid (invalid Version '6.0')
+

@@ -8,7 +8,7 @@ Usage: #definition
 * experimental = true
 
 * group
-  * source = "http://terminology.hl7.org/CodeSystem/v3-ActCode"
+  * source = "http://terminology.hl7.org/CodeSystem/v3-ActCode|11.0.0"
   * target = "https://fhir-terminology.ohdsi.org"
   * element[+]
     * code = #IMP
@@ -58,7 +58,7 @@ Description: "An example mapping of FHIR Encounter admission source codes to OMO
 * experimental = true
 
 * group
-  * source = "http://terminology.hl7.org/CodeSystem/admit-source"
+  * source = "http://terminology.hl7.org/CodeSystem/admit-source|2.0.0"
   * target = "https://fhir-terminology.ohdsi.org"
   * element[+]
     * code = #hosp-trans

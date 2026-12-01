@@ -45,7 +45,7 @@ Usage: #definition
 * experimental = true
 
 * group
-  * source = "http://terminology.hl7.org/CodeSystem/v3-RouteOfAdministration"
+  * source = "http://terminology.hl7.org/CodeSystem/v3-RouteOfAdministration|4.0.0"
   * target = "https://fhir-terminology.ohdsi.org"
   * element[+]
     * code = #IDINJ
