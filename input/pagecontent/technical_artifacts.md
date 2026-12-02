@@ -185,6 +185,7 @@ Besides the CDM table logical models, we have also defined a [RecordSet model](S
 
 The mappings are represented via FHIR StructureMaps and those StructureMaps are presented using the [FHIR Mapping Language](https://hl7.org/fhir/mapping-language.html).  There do not exist mappings for all FHIR resources to all OMOP tables, but rather a select few.  The mappings were chosen from the resources that were profiled by the International Patient Access IG along with Encounter and Procedure which were deemed to be important to map.  For each mapping, there are considerations listed along with the mapping itself.
 
+#### FHIR R5 Maps
 * [Allergy Mapping](StructureMap-AllergyMap.html)
 * [Condition Mapping](StructureMap-ConditionMap.html)
 * [Encounter/Visit Mapping](StructureMap-EncounterVisitMap.html)
@@ -198,6 +199,22 @@ The mappings are represented via FHIR StructureMaps and those StructureMaps are 
 * [Person Mapping](StructureMap-PersonMap.html)
 * [Procedure Mapping](StructureMap-ProcedureMap.html)
 * [Bundle Mapping](StructureMap-RecordSetMap.html)
+
+#### FHIR R4 Maps
+* [Allergy Mapping](StructureMap-AllergyMapV4.html)
+* [Condition Mapping](StructureMap-ConditionMapV4.html)
+* [Encounter/Visit Mapping](StructureMap-EncounterVisitMapV4.html)
+* [Immunization Mapping](StructureMap-ImmunizationMapV4.html)
+* [Medication Statement Mapping](StructureMap-MedicationMapV4.html)
+* Observation Mappings
+  * [Observation to Measurement Mapping](StructureMap-MeasurementMapV4.html)
+  * [Simple Vital Signs to Measurement Mapping](StructureMap-SimpleVitalSignsMapV4.html)
+  * [Blood Pressure to Measurement Mapping](StructureMap-BloodPressureVitalSignsMapV4.html)
+  * [Observation to Observation Mapping](StructureMap-ObservationMapV4.html)
+* [Person Mapping](StructureMap-PersonMapV4.html)
+* [Procedure Mapping](StructureMap-ProcedureMapV4.html)
+* [Bundle Mapping](StructureMap-RecordSetMapV4.html)
+
 
 #### Example Concept Maps
 
