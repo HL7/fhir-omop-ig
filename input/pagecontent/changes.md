@@ -1,13 +1,14 @@
 ### Version 2.0.0
 Here are are the changes made between 2.0.0-ballot and the published version of 2.0.0.
 
-* Added a section in the Use Cases page around [Clinical Decision Support](https://build.fhir.org/ig/HL7/fhir-omop-ig/en/UseCases.html#single-patient-fhir-to-omop-transformation-for-clinical-decision-support)
-* Added a set of FHIR R4 StructureMaps to go along with the R5 maps that already existed.
-
+#### Non-Substantive Changes
+* [FHIR-52548](https://jira.hl7.org/browse/FHIR-52548) - Added a section in the Use Cases page around [Clinical Decision Support](https://build.fhir.org/ig/HL7/fhir-omop-ig/en/UseCases.html#single-patient-fhir-to-omop-transformation-for-clinical-decision-support)
+* [FHIR-59027](https://jira.hl7.org/browse/FHIR-59027) - Added a set of FHIR R4 StructureMaps to go along with the R5 maps that already existed.
+* Assorted Technical Corrections - [FHIR-57817](https://jira.hl7.org/browse/FHIR-57817), [FHIR-57831](https://jira.hl7.org/browse/FHIR-57831), [FHIR-59025](https://jira.hl7.org/browse/FHIR-59025), [FHIR-59026](https://jira.hl7.org/browse/FHIR-59026), [FHIR-59028](https://jira.hl7.org/browse/FHIR-59028), [FHIR-59029](https://jira.hl7.org/browse/FHIR-59029), [FHIR-59317](https://jira.hl7.org/browse/FHIR-59317)
 
 ### Version 2.0.0-ballot
 
-Here are all of the changes made since Version 1.0.0 for the 2.0.0 ballot. This ballot advances the guide's standards status from Informative to Trial-Use (STU 1) and raises its FHIR Maturity Model level from 2 to 4. The central addition is a formal, testable conformance framework; most other changes either support that framework directly or tighten existing guidance in ways the framework required.
+Here are all of the changes made since Version 1.0.0 for the 2.0.0 ballot. This ballot advances the guide's standards status from Informative to Trial-Use (STU 1). The central addition is a formal, testable conformance framework; most other changes either support that framework directly or tighten existing guidance in ways the framework required.
 
 #### Conformance Framework
 
